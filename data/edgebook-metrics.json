@@ -1,24 +1,24 @@
 {
   "schema_version": "1.0",
   "sport": "NFL",
-  "generated_at": "2026-11-25T23:22:06.794477+00:00",
+  "generated_at": "2026-11-28T21:55:46.206508+00:00",
   "minimum_meaningful": 100,
   "versions": [
     {
       "model_version": "0.3.0-da34e463489a",
       "unlabeled": false,
       "from": "2026-09-17",
-      "to": "2026-11-23",
-      "graded": 85,
-      "pending": 11,
+      "to": "2026-11-27",
+      "graded": 90,
+      "pending": 6,
       "significant": false,
       "markets": {
         "moneyline": {
-          "n": 85,
-          "base_rate": 0.4941,
-          "brier": 0.1991,
-          "log_loss": 0.5818,
-          "hit_rate": 0.6824,
+          "n": 90,
+          "base_rate": 0.5,
+          "brier": 0.2018,
+          "log_loss": 0.5875,
+          "hit_rate": 0.6667,
           "baseline_brier": 0.25,
           "calibration": [
             {
@@ -38,9 +38,9 @@
             {
               "from": 0.45,
               "to": 0.5,
-              "n": 2,
-              "predicted": 0.4717,
-              "observed": 0.5
+              "n": 3,
+              "predicted": 0.4777,
+              "observed": 0.6667
             },
             {
               "from": 0.5,
@@ -52,33 +52,33 @@
             {
               "from": 0.55,
               "to": 0.65,
-              "n": 18,
-              "predicted": 0.6076,
-              "observed": 0.6111
+              "n": 19,
+              "predicted": 0.6059,
+              "observed": 0.5789
             },
             {
               "from": 0.65,
               "to": 1.01,
-              "n": 25,
-              "predicted": 0.7371,
-              "observed": 0.76
+              "n": 28,
+              "predicted": 0.7294,
+              "observed": 0.75
             }
           ]
         },
         "closing_moneyline": {
-          "n": 85,
-          "base_rate": 0.4941,
-          "brier": 0.1888,
-          "log_loss": 0.5608,
-          "hit_rate": 0.7412,
+          "n": 90,
+          "base_rate": 0.5,
+          "brier": 0.197,
+          "log_loss": 0.5792,
+          "hit_rate": 0.7333,
           "baseline_brier": 0.25,
           "calibration": [
             {
               "from": 0.0,
               "to": 0.35,
-              "n": 16,
-              "predicted": 0.2791,
-              "observed": 0.125
+              "n": 17,
+              "predicted": 0.2816,
+              "observed": 0.1765
             },
             {
               "from": 0.35,
@@ -90,8 +90,8 @@
             {
               "from": 0.45,
               "to": 0.5,
-              "n": 1,
-              "predicted": 0.4573,
+              "n": 2,
+              "predicted": 0.4703,
               "observed": 0.0
             },
             {
@@ -104,25 +104,25 @@
             {
               "from": 0.55,
               "to": 0.65,
-              "n": 16,
-              "predicted": 0.6015,
-              "observed": 0.625
+              "n": 18,
+              "predicted": 0.598,
+              "observed": 0.6667
             },
             {
               "from": 0.65,
               "to": 1.01,
-              "n": 33,
-              "predicted": 0.7477,
-              "observed": 0.7576
+              "n": 34,
+              "predicted": 0.7488,
+              "observed": 0.7353
             }
           ]
         }
       },
       "projected_total": {
-        "n": 85,
-        "mae": 10.733,
-        "bias": 0.138,
-        "std_error": 1.5058,
+        "n": 90,
+        "mae": 11.186,
+        "bias": 0.006,
+        "std_error": 1.514,
         "by_month": [
           {
             "month": "2026-09",
@@ -140,18 +140,18 @@
           },
           {
             "month": "2026-11",
-            "n": 55,
-            "mae": 11.0,
-            "bias": -1.298,
-            "std_error": 1.9185
+            "n": 60,
+            "mae": 11.657,
+            "bias": -1.377,
+            "std_error": 1.9219
           }
         ]
       },
       "projected_margin": {
-        "n": 85,
-        "mae": 10.309,
-        "bias": 1.526,
-        "std_error": 1.3979,
+        "n": 90,
+        "mae": 10.241,
+        "bias": 1.312,
+        "std_error": 1.3506,
         "by_month": [
           {
             "month": "2026-09",
@@ -169,19 +169,19 @@
           },
           {
             "month": "2026-11",
-            "n": 55,
-            "mae": 9.647,
-            "bias": -0.084,
-            "std_error": 1.635
+            "n": 60,
+            "mae": 9.6,
+            "bias": -0.27,
+            "std_error": 1.5543
           }
         ]
       },
       "closing_line": {
         "total": {
-          "n": 85,
-          "mae": 10.359,
-          "bias": 0.1,
-          "std_error": 1.4565,
+          "n": 90,
+          "mae": 10.644,
+          "bias": -0.044,
+          "std_error": 1.448,
           "by_month": [
             {
               "month": "2026-09",
@@ -199,18 +199,18 @@
             },
             {
               "month": "2026-11",
-              "n": 55,
-              "mae": 10.282,
-              "bias": -1.282,
-              "std_error": 1.823
+              "n": 60,
+              "mae": 10.717,
+              "bias": -1.383,
+              "std_error": 1.8016
             }
           ]
         },
         "margin": {
-          "n": 85,
-          "mae": 10.082,
-          "bias": 1.471,
-          "std_error": 1.3411,
+          "n": 90,
+          "mae": 10.067,
+          "bias": 1.111,
+          "std_error": 1.3136,
           "by_month": [
             {
               "month": "2026-09",
@@ -228,23 +228,23 @@
             },
             {
               "month": "2026-11",
-              "n": 55,
-              "mae": 9.545,
-              "bias": -0.364,
-              "std_error": 1.5859
+              "n": 60,
+              "mae": 9.567,
+              "bias": -0.75,
+              "std_error": 1.5358
             }
           ]
         }
       },
       "interval_coverage": {
         "margin": {
-          "n": 85,
-          "covered": 0.7882,
+          "n": 90,
+          "covered": 0.7889,
           "nominal": 0.8
         },
         "total": {
-          "n": 85,
-          "covered": 0.7765,
+          "n": 90,
+          "covered": 0.7556,
           "nominal": 0.8
         }
       }
@@ -1169,10 +1169,164 @@
     {
       "model_version": "0.3.0-3c46f5d4484f",
       "unlabeled": false,
+      "from": "2026-11-25",
+      "to": "2026-11-27",
+      "graded": 5,
+      "pending": 11,
+      "significant": false,
+      "markets": {
+        "moneyline": {
+          "n": 5,
+          "base_rate": 0.6,
+          "brier": 0.2581,
+          "log_loss": 0.7103,
+          "hit_rate": 0.4,
+          "baseline_brier": 0.25,
+          "calibration": [
+            {
+              "from": 0.45,
+              "to": 0.5,
+              "n": 1,
+              "predicted": 0.453,
+              "observed": 1.0
+            },
+            {
+              "from": 0.5,
+              "to": 0.55,
+              "n": 1,
+              "predicted": 0.5458,
+              "observed": 0.0
+            },
+            {
+              "from": 0.65,
+              "to": 1.01,
+              "n": 3,
+              "predicted": 0.6715,
+              "observed": 0.6667
+            }
+          ]
+        },
+        "closing_moneyline": {
+          "n": 5,
+          "base_rate": 0.6,
+          "brier": 0.3364,
+          "log_loss": 0.8926,
+          "hit_rate": 0.6,
+          "baseline_brier": 0.25,
+          "calibration": [
+            {
+              "from": 0.0,
+              "to": 0.35,
+              "n": 1,
+              "predicted": 0.3225,
+              "observed": 1.0
+            },
+            {
+              "from": 0.45,
+              "to": 0.5,
+              "n": 1,
+              "predicted": 0.4834,
+              "observed": 0.0
+            },
+            {
+              "from": 0.55,
+              "to": 0.65,
+              "n": 2,
+              "predicted": 0.57,
+              "observed": 1.0
+            },
+            {
+              "from": 0.65,
+              "to": 1.01,
+              "n": 1,
+              "predicted": 0.7868,
+              "observed": 0.0
+            }
+          ]
+        }
+      },
+      "projected_total": {
+        "n": 5,
+        "mae": 19.2,
+        "bias": -1.96,
+        "std_error": 9.3665,
+        "by_month": [
+          {
+            "month": "2026-11",
+            "n": 5,
+            "mae": 19.2,
+            "bias": -1.96,
+            "std_error": 9.3665
+          }
+        ]
+      },
+      "projected_margin": {
+        "n": 5,
+        "mae": 9.16,
+        "bias": -2.6,
+        "std_error": 4.9881,
+        "by_month": [
+          {
+            "month": "2026-11",
+            "n": 5,
+            "mae": 9.16,
+            "bias": -2.6,
+            "std_error": 4.9881
+          }
+        ]
+      },
+      "closing_line": {
+        "total": {
+          "n": 5,
+          "mae": 15.5,
+          "bias": -2.5,
+          "std_error": 8.0598,
+          "by_month": [
+            {
+              "month": "2026-11",
+              "n": 5,
+              "mae": 15.5,
+              "bias": -2.5,
+              "std_error": 8.0598
+            }
+          ]
+        },
+        "margin": {
+          "n": 5,
+          "mae": 9.8,
+          "bias": -5.0,
+          "std_error": 5.6,
+          "by_month": [
+            {
+              "month": "2026-11",
+              "n": 5,
+              "mae": 9.8,
+              "bias": -5.0,
+              "std_error": 5.6
+            }
+          ]
+        }
+      },
+      "interval_coverage": {
+        "margin": {
+          "n": 5,
+          "covered": 0.8,
+          "nominal": 0.8
+        },
+        "total": {
+          "n": 5,
+          "covered": 0.4,
+          "nominal": 0.8
+        }
+      }
+    },
+    {
+      "model_version": "0.3.0-23c9a480365a",
+      "unlabeled": false,
       "from": null,
       "to": null,
       "graded": 0,
-      "pending": 16,
+      "pending": 23,
       "significant": false,
       "markets": {},
       "projected_total": null,
