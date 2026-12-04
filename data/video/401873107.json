@@ -555,7 +555,7 @@
         },
         "sobre": {
           "pass_yds": {
-            "200": 0.2493,
+            "200": 0.2494,
             "250": 0.0806,
             "300": 0.0213,
             "350": 0.0045
@@ -563,8 +563,8 @@
           "pass_td": {
             "1": 0.8388,
             "2": 0.5223,
-            "3": 0.2329,
-            "4": 0.0754
+            "3": 0.2328,
+            "4": 0.0753
           },
           "rush_yds": {
             "50": 0.0,
@@ -585,11 +585,11 @@
             "10": 0.0
           },
           "td": {
-            "1": 0.0156,
+            "1": 0.0155,
             "2": 0.0001
           }
         },
-        "anytime_td": 0.0156,
+        "anytime_td": 0.0155,
         "mejor": {
           "stat": "pass_yds",
           "valor": 326,
@@ -602,9 +602,9 @@
             "stat": "pass_td",
             "umbral": 3,
             "texto": "3+ pases de touchdown",
-            "p_evento": 0.2329,
+            "p_evento": 0.2328,
             "p_gana": 0.8368,
-            "p_gana_si_no": 0.4525,
+            "p_gana_si_no": 0.4526,
             "empuje": 0.2948
           },
           {
@@ -620,10 +620,10 @@
             "stat": "pass_yds",
             "umbral": 200,
             "texto": "200+ yardas por pase",
-            "p_evento": 0.2493,
-            "p_gana": 0.6101,
-            "p_gana_si_no": 0.5194,
-            "empuje": 0.0681
+            "p_evento": 0.2494,
+            "p_gana": 0.6103,
+            "p_gana_si_no": 0.5193,
+            "empuje": 0.0683
           }
         ]
       },
@@ -668,16 +668,16 @@
           },
           "rec": {
             "4": 0.2611,
-            "6": 0.0692,
+            "6": 0.0693,
             "8": 0.0141,
             "10": 0.0027
           },
           "td": {
-            "1": 0.3889,
-            "2": 0.0772
+            "1": 0.3887,
+            "2": 0.0775
           }
         },
-        "anytime_td": 0.3889,
+        "anytime_td": 0.3887,
         "mejor": {
           "stat": "rush_yds",
           "valor": 173,
@@ -708,10 +708,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.3889,
-            "p_gana": 0.656,
-            "p_gana_si_no": 0.4695,
-            "empuje": 0.114
+            "p_evento": 0.3887,
+            "p_gana": 0.6563,
+            "p_gana_si_no": 0.4693,
+            "empuje": 0.1143
           }
         ]
       },
@@ -761,11 +761,11 @@
             "10": 0.0006
           },
           "td": {
-            "1": 0.2649,
-            "2": 0.0339
+            "1": 0.2652,
+            "2": 0.0338
           }
         },
-        "anytime_td": 0.2649,
+        "anytime_td": 0.2652,
         "mejor": {
           "stat": "rush_yds",
           "valor": 116,
@@ -787,7 +787,7 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.2649,
+            "p_evento": 0.2652,
             "p_gana": 0.6806,
             "p_gana_si_no": 0.492,
             "empuje": 0.1386
@@ -799,7 +799,7 @@
         "espn_id": 4047650,
         "jugador": "DK Metcalf",
         "posicion": "WR",
-        "en_duda": false,
+        "en_duda": true,
         "media": {
           "pass_yds": 0.0,
           "pass_td": 0.0,
@@ -829,22 +829,22 @@
           },
           "rec_yds": {
             "50": 0.3094,
-            "75": 0.1505,
+            "75": 0.1506,
             "100": 0.0683,
             "125": 0.0315
           },
           "rec": {
-            "4": 0.3734,
+            "4": 0.3735,
             "6": 0.1284,
             "8": 0.034,
             "10": 0.007
           },
           "td": {
-            "1": 0.2685,
+            "1": 0.2689,
             "2": 0.0357
           }
         },
-        "anytime_td": 0.2685,
+        "anytime_td": 0.2689,
         "mejor": {
           "stat": "rec_yds",
           "valor": 157,
@@ -857,19 +857,19 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.2685,
-            "p_gana": 0.6726,
+            "p_evento": 0.2689,
+            "p_gana": 0.6724,
             "p_gana_si_no": 0.4941,
-            "empuje": 0.1306
+            "empuje": 0.1304
           },
           {
             "stat": "rec_yds",
             "umbral": 75,
             "texto": "75+ yardas por recepción",
-            "p_evento": 0.1505,
-            "p_gana": 0.6093,
-            "p_gana_si_no": 0.5301,
-            "empuje": 0.0673
+            "p_evento": 0.1506,
+            "p_gana": 0.6096,
+            "p_gana_si_no": 0.53,
+            "empuje": 0.0676
           },
           {
             "stat": "rec",
@@ -884,10 +884,10 @@
             "stat": "rec",
             "umbral": 4,
             "texto": "4+ recepciones",
-            "p_evento": 0.3734,
-            "p_gana": 0.5067,
+            "p_evento": 0.3735,
+            "p_gana": 0.5068,
             "p_gana_si_no": 0.563,
-            "empuje": -0.0353
+            "empuje": -0.0352
           },
           {
             "stat": "rec_yds",
@@ -947,7 +947,7 @@
           },
           "td": {
             "1": 0.1249,
-            "2": 0.0079
+            "2": 0.0078
           }
         },
         "anytime_td": 0.1249,
@@ -993,7 +993,7 @@
         "espn_id": 4035687,
         "jugador": "Michael Pittman",
         "posicion": "WR",
-        "en_duda": false,
+        "en_duda": true,
         "media": {
           "pass_yds": 0.0,
           "pass_td": 0.0,
@@ -1034,11 +1034,11 @@
             "10": 0.0003
           },
           "td": {
-            "1": 0.1268,
+            "1": 0.1271,
             "2": 0.0072
           }
         },
-        "anytime_td": 0.1268,
+        "anytime_td": 0.1271,
         "mejor": {
           "stat": "rec_yds",
           "valor": 112,
@@ -1051,9 +1051,9 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.1268,
+            "p_evento": 0.1271,
             "p_gana": 0.664,
-            "p_gana_si_no": 0.5243,
+            "p_gana_si_no": 0.5242,
             "empuje": 0.122
           },
           {
@@ -1072,7 +1072,7 @@
         "espn_id": 4361411,
         "jugador": "Pat Freiermuth",
         "posicion": "TE",
-        "en_duda": false,
+        "en_duda": true,
         "media": {
           "pass_yds": 0.0,
           "pass_td": 0.0,
@@ -1113,11 +1113,11 @@
             "10": 0.0005
           },
           "td": {
-            "1": 0.2924,
-            "2": 0.0462
+            "1": 0.2921,
+            "2": 0.0461
           }
         },
-        "anytime_td": 0.2924,
+        "anytime_td": 0.2921,
         "mejor": {
           "stat": "rec_yds",
           "valor": 103,
@@ -1130,7 +1130,7 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.2924,
+            "p_evento": 0.2921,
             "p_gana": 0.658,
             "p_gana_si_no": 0.4941,
             "empuje": 0.116
@@ -1175,7 +1175,7 @@
           "pass_yds": {
             "200": 0.7225,
             "250": 0.4981,
-            "300": 0.2987,
+            "300": 0.2986,
             "350": 0.1565
           },
           "pass_td": {
@@ -1247,10 +1247,10 @@
             "stat": "pass_yds",
             "umbral": 300,
             "texto": "300+ yardas por pase",
-            "p_evento": 0.2987,
-            "p_gana": 0.5082,
-            "p_gana_si_no": 0.4319,
-            "empuje": 0.0535
+            "p_evento": 0.2986,
+            "p_gana": 0.508,
+            "p_gana_si_no": 0.432,
+            "empuje": 0.0533
           },
           {
             "stat": "pass_yds",
@@ -1303,7 +1303,7 @@
             "125": 0.0001
           },
           "rec": {
-            "4": 0.1457,
+            "4": 0.1458,
             "6": 0.0257,
             "8": 0.0037,
             "10": 0.0003
@@ -1382,7 +1382,7 @@
             "125": 0.0002
           },
           "rec": {
-            "4": 0.0885,
+            "4": 0.0886,
             "6": 0.012,
             "8": 0.0014,
             "10": 0.0001

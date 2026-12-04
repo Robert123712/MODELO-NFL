@@ -555,7 +555,7 @@
         },
         "sobre": {
           "pass_yds": {
-            "200": 0.2349,
+            "200": 0.2348,
             "250": 0.0716,
             "300": 0.0182,
             "350": 0.0044
@@ -620,10 +620,10 @@
             "stat": "pass_yds",
             "umbral": 200,
             "texto": "200+ yardas por pase",
-            "p_evento": 0.2349,
-            "p_gana": 0.5334,
-            "p_gana_si_no": 0.4308,
-            "empuje": 0.0785
+            "p_evento": 0.2348,
+            "p_gana": 0.5336,
+            "p_gana_si_no": 0.4307,
+            "empuje": 0.0787
           }
         ]
       },
@@ -661,7 +661,7 @@
             "125": 0.0101
           },
           "rec_yds": {
-            "50": 0.0414,
+            "50": 0.0415,
             "75": 0.0064,
             "100": 0.0011,
             "125": 0.0001
@@ -828,10 +828,10 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.6236,
-            "75": 0.411,
-            "100": 0.2548,
-            "125": 0.1532
+            "50": 0.6237,
+            "75": 0.4111,
+            "100": 0.2547,
+            "125": 0.1531
           },
           "rec": {
             "4": 0.7144,
@@ -875,19 +875,19 @@
             "stat": "rec_yds",
             "umbral": 125,
             "texto": "125+ yardas por recepción",
-            "p_evento": 0.1532,
-            "p_gana": 0.5157,
+            "p_evento": 0.1531,
+            "p_gana": 0.516,
             "p_gana_si_no": 0.4439,
-            "empuje": 0.0608
+            "empuje": 0.0611
           },
           {
             "stat": "rec_yds",
             "umbral": 100,
             "texto": "100+ yardas por recepción",
-            "p_evento": 0.2548,
-            "p_gana": 0.4941,
-            "p_gana_si_no": 0.4415,
-            "empuje": 0.0392
+            "p_evento": 0.2547,
+            "p_gana": 0.4943,
+            "p_gana_si_no": 0.4414,
+            "empuje": 0.0394
           },
           {
             "stat": "rec",
@@ -902,10 +902,10 @@
             "stat": "rec_yds",
             "umbral": 75,
             "texto": "75+ yardas por recepción",
-            "p_evento": 0.411,
-            "p_gana": 0.4805,
-            "p_gana_si_no": 0.437,
-            "empuje": 0.0256
+            "p_evento": 0.4111,
+            "p_gana": 0.4804,
+            "p_gana_si_no": 0.4371,
+            "empuje": 0.0255
           }
         ]
       },
@@ -943,8 +943,8 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.2911,
-            "75": 0.128,
+            "50": 0.2912,
+            "75": 0.1281,
             "100": 0.0495,
             "125": 0.0179
           },
@@ -990,10 +990,10 @@
             "stat": "rec_yds",
             "umbral": 75,
             "texto": "75+ yardas por recepción",
-            "p_evento": 0.128,
-            "p_gana": 0.5047,
+            "p_evento": 0.1281,
+            "p_gana": 0.5043,
             "p_gana_si_no": 0.4476,
-            "empuje": 0.0498
+            "empuje": 0.0494
           },
           {
             "stat": "rec",
@@ -1008,10 +1008,10 @@
             "stat": "rec_yds",
             "umbral": 50,
             "texto": "50+ yardas por recepción",
-            "p_evento": 0.2911,
-            "p_gana": 0.4864,
+            "p_evento": 0.2912,
+            "p_gana": 0.4863,
             "p_gana_si_no": 0.442,
-            "empuje": 0.0315
+            "empuje": 0.0314
           }
         ]
       },
@@ -1050,7 +1050,7 @@
           },
           "rec_yds": {
             "50": 0.2865,
-            "75": 0.1259,
+            "75": 0.1258,
             "100": 0.0527,
             "125": 0.02
           },
@@ -1087,10 +1087,10 @@
             "stat": "rec_yds",
             "umbral": 75,
             "texto": "75+ yardas por recepción",
-            "p_evento": 0.1259,
-            "p_gana": 0.5083,
+            "p_evento": 0.1258,
+            "p_gana": 0.5087,
             "p_gana_si_no": 0.4472,
-            "empuje": 0.0534
+            "empuje": 0.0538
           },
           {
             "stat": "rec",
@@ -1233,7 +1233,7 @@
             "350": 0.1397
           },
           "pass_td": {
-            "1": 0.8444,
+            "1": 0.8443,
             "2": 0.5301,
             "3": 0.2399,
             "4": 0.0833
@@ -1364,7 +1364,7 @@
           },
           "td": {
             "1": 0.38,
-            "2": 0.0726
+            "2": 0.0724
           }
         },
         "anytime_td": 0.38,
@@ -1390,9 +1390,9 @@
             "umbral": 1,
             "texto": "1+ touchdowns",
             "p_evento": 0.38,
-            "p_gana": 0.6576,
-            "p_gana_si_no": 0.471,
-            "empuje": 0.1157
+            "p_gana": 0.6582,
+            "p_gana_si_no": 0.4706,
+            "empuje": 0.1163
           }
         ]
       },
@@ -1469,9 +1469,9 @@
             "umbral": 1,
             "texto": "1+ touchdowns",
             "p_evento": 0.1286,
-            "p_gana": 0.6921,
-            "p_gana_si_no": 0.5197,
-            "empuje": 0.1502
+            "p_gana": 0.6913,
+            "p_gana_si_no": 0.5199,
+            "empuje": 0.1494
           }
         ]
       },
@@ -1636,11 +1636,11 @@
             "10": 0.0259
           },
           "td": {
-            "1": 0.3829,
+            "1": 0.383,
             "2": 0.0791
           }
         },
-        "anytime_td": 0.3829,
+        "anytime_td": 0.383,
         "mejor": {
           "stat": "rec_yds",
           "valor": 240,
@@ -1653,10 +1653,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.3829,
-            "p_gana": 0.6621,
-            "p_gana_si_no": 0.4673,
-            "empuje": 0.1202
+            "p_evento": 0.383,
+            "p_gana": 0.6619,
+            "p_gana_si_no": 0.4674,
+            "empuje": 0.12
           },
           {
             "stat": "rec",
@@ -1866,9 +1866,9 @@
             "umbral": 1,
             "texto": "1+ touchdowns",
             "p_evento": 0.1337,
-            "p_gana": 0.653,
-            "p_gana_si_no": 0.5248,
-            "empuje": 0.1111
+            "p_gana": 0.6537,
+            "p_gana_si_no": 0.5246,
+            "empuje": 0.1118
           }
         ]
       }

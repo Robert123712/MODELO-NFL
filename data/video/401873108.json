@@ -555,9 +555,9 @@
         },
         "sobre": {
           "pass_yds": {
-            "200": 0.5821,
-            "250": 0.3481,
-            "300": 0.1826,
+            "200": 0.5822,
+            "250": 0.3482,
+            "300": 0.1827,
             "350": 0.0841
           },
           "pass_td": {
@@ -620,28 +620,28 @@
             "stat": "pass_yds",
             "umbral": 300,
             "texto": "300+ yardas por pase",
-            "p_evento": 0.1826,
-            "p_gana": 0.6944,
+            "p_evento": 0.1827,
+            "p_gana": 0.6946,
             "p_gana_si_no": 0.6283,
-            "empuje": 0.054
+            "empuje": 0.0542
           },
           {
             "stat": "pass_yds",
             "umbral": 250,
             "texto": "250+ yardas por pase",
-            "p_evento": 0.3481,
-            "p_gana": 0.678,
+            "p_evento": 0.3482,
+            "p_gana": 0.6781,
             "p_gana_si_no": 0.6203,
-            "empuje": 0.0376
+            "empuje": 0.0377
           },
           {
             "stat": "pass_yds",
             "umbral": 200,
             "texto": "200+ yardas por pase",
-            "p_evento": 0.5821,
-            "p_gana": 0.655,
-            "p_gana_si_no": 0.62,
-            "empuje": 0.0146
+            "p_evento": 0.5822,
+            "p_gana": 0.6551,
+            "p_gana_si_no": 0.6199,
+            "empuje": 0.0147
           }
         ]
       },
@@ -747,7 +747,7 @@
         "espn_id": 4685512,
         "jugador": "Jadarian Price",
         "posicion": "RB",
-        "en_duda": false,
+        "en_duda": true,
         "media": {
           "pass_yds": 0.0,
           "pass_td": 0.0,
@@ -858,7 +858,7 @@
             "50": 0.8126,
             "75": 0.659,
             "100": 0.4966,
-            "125": 0.3529
+            "125": 0.3528
           },
           "rec": {
             "4": 0.8701,
@@ -911,10 +911,10 @@
             "stat": "rec_yds",
             "umbral": 125,
             "texto": "125+ yardas por recepción",
-            "p_evento": 0.3529,
-            "p_gana": 0.6699,
-            "p_gana_si_no": 0.6243,
-            "empuje": 0.0295
+            "p_evento": 0.3528,
+            "p_gana": 0.6698,
+            "p_gana_si_no": 0.6244,
+            "empuje": 0.0294
           },
           {
             "stat": "rec_yds",
@@ -1020,7 +1020,7 @@
         "espn_id": 2977187,
         "jugador": "Cooper Kupp",
         "posicion": "WR",
-        "en_duda": false,
+        "en_duda": true,
         "media": {
           "pass_yds": 0.0,
           "pass_td": 0.0,
@@ -1420,7 +1420,7 @@
           "rec": {
             "4": 0.8968,
             "6": 0.7038,
-            "8": 0.4726,
+            "8": 0.4727,
             "10": 0.2736
           },
           "td": {
@@ -1459,10 +1459,10 @@
             "stat": "rec",
             "umbral": 8,
             "texto": "8+ recepciones",
-            "p_evento": 0.4726,
-            "p_gana": 0.3185,
-            "p_gana_si_no": 0.3921,
-            "empuje": -0.0388
+            "p_evento": 0.4727,
+            "p_gana": 0.3184,
+            "p_gana_si_no": 0.3922,
+            "empuje": -0.0389
           },
           {
             "stat": "rec_yds",
@@ -1752,7 +1752,7 @@
         "espn_id": 3676833,
         "jugador": "KaVontae Turpin",
         "posicion": "WR",
-        "en_duda": false,
+        "en_duda": true,
         "media": {
           "pass_yds": 0.0,
           "pass_td": 0.0,
