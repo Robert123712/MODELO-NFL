@@ -555,15 +555,15 @@
         },
         "sobre": {
           "pass_yds": {
-            "200": 0.7674,
-            "250": 0.5498,
-            "300": 0.3438,
+            "200": 0.7677,
+            "250": 0.5502,
+            "300": 0.3441,
             "350": 0.1911
           },
           "pass_td": {
             "1": 0.8904,
             "2": 0.6234,
-            "3": 0.3143,
+            "3": 0.3146,
             "4": 0.1225
           },
           "rush_yds": {
@@ -585,11 +585,11 @@
             "10": 0.0
           },
           "td": {
-            "1": 0.1921,
-            "2": 0.0168
+            "1": 0.1922,
+            "2": 0.0169
           }
         },
-        "anytime_td": 0.1921,
+        "anytime_td": 0.1922,
         "mejor": {
           "stat": "pass_yds",
           "valor": 523,
@@ -611,10 +611,10 @@
             "stat": "pass_td",
             "umbral": 3,
             "texto": "3+ pases de touchdown",
-            "p_evento": 0.3143,
-            "p_gana": 0.8034,
-            "p_gana_si_no": 0.4358,
-            "empuje": 0.2521
+            "p_evento": 0.3146,
+            "p_gana": 0.8032,
+            "p_gana_si_no": 0.4357,
+            "empuje": 0.2519
           },
           {
             "stat": "pass_yds",
@@ -629,19 +629,19 @@
             "stat": "pass_yds",
             "umbral": 300,
             "texto": "300+ yardas por pase",
-            "p_evento": 0.3438,
-            "p_gana": 0.5998,
-            "p_gana_si_no": 0.5259,
-            "empuje": 0.0485
+            "p_evento": 0.3441,
+            "p_gana": 0.6001,
+            "p_gana_si_no": 0.5257,
+            "empuje": 0.0488
           },
           {
             "stat": "pass_yds",
             "umbral": 250,
             "texto": "250+ yardas por pase",
-            "p_evento": 0.5498,
-            "p_gana": 0.5737,
-            "p_gana_si_no": 0.524,
-            "empuje": 0.0224
+            "p_evento": 0.5502,
+            "p_gana": 0.5738,
+            "p_gana_si_no": 0.5238,
+            "empuje": 0.0225
           }
         ]
       },
@@ -679,23 +679,23 @@
             "125": 0.007
           },
           "rec_yds": {
-            "50": 0.1189,
+            "50": 0.1188,
             "75": 0.0266,
             "100": 0.006,
             "125": 0.0017
           },
           "rec": {
             "4": 0.528,
-            "6": 0.234,
+            "6": 0.2338,
             "8": 0.0854,
             "10": 0.0261
           },
           "td": {
-            "1": 0.3809,
-            "2": 0.0767
+            "1": 0.3812,
+            "2": 0.0765
           }
         },
-        "anytime_td": 0.3809,
+        "anytime_td": 0.3812,
         "mejor": {
           "stat": "rush_yds",
           "valor": 118,
@@ -717,10 +717,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.3809,
-            "p_gana": 0.6603,
-            "p_gana_si_no": 0.4843,
-            "empuje": 0.109
+            "p_evento": 0.3812,
+            "p_gana": 0.6611,
+            "p_gana_si_no": 0.4837,
+            "empuje": 0.1098
           }
         ]
       },
@@ -770,11 +770,11 @@
             "10": 0.0001
           },
           "td": {
-            "1": 0.2927,
-            "2": 0.0424
+            "1": 0.293,
+            "2": 0.0422
           }
         },
-        "anytime_td": 0.2927,
+        "anytime_td": 0.293,
         "mejor": {
           "stat": "rush_yds",
           "valor": 109,
@@ -796,10 +796,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.2927,
-            "p_gana": 0.6676,
-            "p_gana_si_no": 0.5032,
-            "empuje": 0.1163
+            "p_evento": 0.293,
+            "p_gana": 0.6689,
+            "p_gana_si_no": 0.5025,
+            "empuje": 0.1176
           }
         ]
       },
@@ -838,22 +838,22 @@
           },
           "rec_yds": {
             "50": 0.8196,
-            "75": 0.6324,
-            "100": 0.4513,
+            "75": 0.6326,
+            "100": 0.4514,
             "125": 0.3008
           },
           "rec": {
             "4": 0.8444,
             "6": 0.6408,
-            "8": 0.4151,
+            "8": 0.4152,
             "10": 0.2324
           },
           "td": {
-            "1": 0.4491,
-            "2": 0.1123
+            "1": 0.4488,
+            "2": 0.1124
           }
         },
-        "anytime_td": 0.4491,
+        "anytime_td": 0.4488,
         "mejor": {
           "stat": "rec_yds",
           "valor": 286,
@@ -866,10 +866,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.4491,
-            "p_gana": 0.6506,
-            "p_gana_si_no": 0.4703,
-            "empuje": 0.0993
+            "p_evento": 0.4488,
+            "p_gana": 0.6502,
+            "p_gana_si_no": 0.4708,
+            "empuje": 0.0989
           },
           {
             "stat": "rec",
@@ -884,10 +884,10 @@
             "stat": "rec",
             "umbral": 8,
             "texto": "8+ recepciones",
-            "p_evento": 0.4151,
-            "p_gana": 0.5042,
-            "p_gana_si_no": 0.5847,
-            "empuje": -0.0471
+            "p_evento": 0.4152,
+            "p_gana": 0.5041,
+            "p_gana_si_no": 0.5848,
+            "empuje": -0.0472
           },
           {
             "stat": "rec_yds",
@@ -902,10 +902,10 @@
             "stat": "rec_yds",
             "umbral": 100,
             "texto": "100+ yardas por recepción",
-            "p_evento": 0.4513,
-            "p_gana": 0.5706,
+            "p_evento": 0.4514,
+            "p_gana": 0.5707,
             "p_gana_si_no": 0.5354,
-            "empuje": 0.0193
+            "empuje": 0.0194
           }
         ]
       },
@@ -943,9 +943,9 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.2291,
-            "75": 0.0966,
-            "100": 0.0382,
+            "50": 0.2294,
+            "75": 0.0968,
+            "100": 0.0383,
             "125": 0.0147
           },
           "rec": {
@@ -955,11 +955,11 @@
             "10": 0.0011
           },
           "td": {
-            "1": 0.1483,
-            "2": 0.0108
+            "1": 0.1486,
+            "2": 0.011
           }
         },
-        "anytime_td": 0.1483,
+        "anytime_td": 0.1486,
         "mejor": {
           "stat": "rec_yds",
           "valor": 133,
@@ -972,10 +972,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.1483,
-            "p_gana": 0.6709,
-            "p_gana_si_no": 0.5305,
-            "empuje": 0.1196
+            "p_evento": 0.1486,
+            "p_gana": 0.6729,
+            "p_gana_si_no": 0.5301,
+            "empuje": 0.1216
           },
           {
             "stat": "rec",
@@ -990,10 +990,10 @@
             "stat": "rec_yds",
             "umbral": 50,
             "texto": "50+ yardas por recepción",
-            "p_evento": 0.2291,
-            "p_gana": 0.5749,
-            "p_gana_si_no": 0.5443,
-            "empuje": 0.0236
+            "p_evento": 0.2294,
+            "p_gana": 0.5745,
+            "p_gana_si_no": 0.5444,
+            "empuje": 0.0232
           }
         ]
       },
@@ -1031,7 +1031,7 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.1435,
+            "50": 0.1436,
             "75": 0.0555,
             "100": 0.0212,
             "125": 0.0072
@@ -1043,11 +1043,11 @@
             "10": 0.0003
           },
           "td": {
-            "1": 0.274,
+            "1": 0.2738,
             "2": 0.0368
           }
         },
-        "anytime_td": 0.274,
+        "anytime_td": 0.2738,
         "mejor": {
           "stat": "rec_yds",
           "valor": 117,
@@ -1060,10 +1060,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.274,
-            "p_gana": 0.6628,
+            "p_evento": 0.2738,
+            "p_gana": 0.6629,
             "p_gana_si_no": 0.5092,
-            "empuje": 0.1115
+            "empuje": 0.1116
           },
           {
             "stat": "rec",
@@ -1078,10 +1078,10 @@
             "stat": "rec_yds",
             "umbral": 50,
             "texto": "50+ yardas por recepción",
-            "p_evento": 0.1435,
-            "p_gana": 0.577,
-            "p_gana_si_no": 0.547,
-            "empuje": 0.0257
+            "p_evento": 0.1436,
+            "p_gana": 0.5773,
+            "p_gana_si_no": 0.5469,
+            "empuje": 0.026
           }
         ]
       },
@@ -1119,28 +1119,28 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.1125,
+            "50": 0.1126,
             "75": 0.0341,
             "100": 0.0106,
-            "125": 0.0026
+            "125": 0.0025
           },
           "rec": {
-            "4": 0.0986,
+            "4": 0.0987,
             "6": 0.0131,
             "8": 0.0014,
             "10": 0.0
           },
           "td": {
-            "1": 0.1095,
+            "1": 0.1097,
             "2": 0.0045
           }
         },
-        "anytime_td": 0.1095,
+        "anytime_td": 0.1097,
         "mejor": {
           "stat": "rec_yds",
           "valor": 101,
           "td": 0,
-          "gano": true,
+          "gano": false,
           "una_de_cada": 100
         },
         "eventos": []
@@ -1163,13 +1163,13 @@
         },
         "sobre": {
           "pass_yds": {
-            "200": 0.7037,
-            "250": 0.4701,
-            "300": 0.2682,
-            "350": 0.1363
+            "200": 0.7039,
+            "250": 0.4707,
+            "300": 0.2683,
+            "350": 0.1366
           },
           "pass_td": {
-            "1": 0.8137,
+            "1": 0.8139,
             "2": 0.4779,
             "3": 0.1994,
             "4": 0.061
@@ -1193,11 +1193,11 @@
             "10": 0.0
           },
           "td": {
-            "1": 0.0749,
-            "2": 0.0039
+            "1": 0.072,
+            "2": 0.0026
           }
         },
-        "anytime_td": 0.0749,
+        "anytime_td": 0.072,
         "mejor": {
           "stat": "pass_yds",
           "valor": 492,
@@ -1228,28 +1228,28 @@
             "stat": "pass_yds",
             "umbral": 350,
             "texto": "350+ yardas por pase",
-            "p_evento": 0.1363,
-            "p_gana": 0.518,
-            "p_gana_si_no": 0.4333,
-            "empuje": 0.0732
+            "p_evento": 0.1366,
+            "p_gana": 0.5168,
+            "p_gana_si_no": 0.4334,
+            "empuje": 0.072
           },
           {
             "stat": "pass_yds",
             "umbral": 300,
             "texto": "300+ yardas por pase",
-            "p_evento": 0.2682,
-            "p_gana": 0.5022,
+            "p_evento": 0.2683,
+            "p_gana": 0.5024,
             "p_gana_si_no": 0.4237,
-            "empuje": 0.0574
+            "empuje": 0.0576
           },
           {
             "stat": "pass_yds",
             "umbral": 250,
             "texto": "250+ yardas por pase",
-            "p_evento": 0.4701,
-            "p_gana": 0.4805,
-            "p_gana_si_no": 0.4131,
-            "empuje": 0.0357
+            "p_evento": 0.4707,
+            "p_gana": 0.4801,
+            "p_gana_si_no": 0.4134,
+            "empuje": 0.0353
           }
         ]
       },
@@ -1282,7 +1282,7 @@
           },
           "rush_yds": {
             "50": 0.657,
-            "75": 0.3977,
+            "75": 0.3978,
             "100": 0.1965,
             "125": 0.0872
           },
@@ -1293,17 +1293,17 @@
             "125": 0.0013
           },
           "rec": {
-            "4": 0.2697,
+            "4": 0.2696,
             "6": 0.0712,
             "8": 0.0137,
             "10": 0.0031
           },
           "td": {
-            "1": 0.5673,
-            "2": 0.1861
+            "1": 0.5686,
+            "2": 0.1942
           }
         },
-        "anytime_td": 0.5673,
+        "anytime_td": 0.5686,
         "mejor": {
           "stat": "rush_yds",
           "valor": 184,
@@ -1325,28 +1325,28 @@
             "stat": "td",
             "umbral": 2,
             "texto": "2+ touchdowns",
-            "p_evento": 0.1861,
-            "p_gana": 0.6609,
-            "p_gana_si_no": 0.3954,
-            "empuje": 0.2161
+            "p_evento": 0.1942,
+            "p_gana": 0.6576,
+            "p_gana_si_no": 0.3935,
+            "empuje": 0.2128
           },
           {
             "stat": "rush_yds",
             "umbral": 75,
             "texto": "75+ yardas por tierra",
-            "p_evento": 0.3977,
-            "p_gana": 0.6289,
-            "p_gana_si_no": 0.3233,
-            "empuje": 0.1841
+            "p_evento": 0.3978,
+            "p_gana": 0.629,
+            "p_gana_si_no": 0.3231,
+            "empuje": 0.1842
           },
           {
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.5673,
-            "p_gana": 0.5371,
-            "p_gana_si_no": 0.3238,
-            "empuje": 0.0923
+            "p_evento": 0.5686,
+            "p_gana": 0.5399,
+            "p_gana_si_no": 0.3194,
+            "empuje": 0.0951
           }
         ]
       },
@@ -1361,7 +1361,7 @@
           "pass_td": 0.0,
           "rush_yds": 38.0,
           "rec_yds": 26.3,
-          "rec": 2.6,
+          "rec": 2.5,
           "td": 0.5
         },
         "sobre": {
@@ -1384,23 +1384,23 @@
             "125": 0.0096
           },
           "rec_yds": {
-            "50": 0.1569,
-            "75": 0.0536,
+            "50": 0.1568,
+            "75": 0.0535,
             "100": 0.0179,
             "125": 0.0051
           },
           "rec": {
-            "4": 0.2422,
-            "6": 0.0627,
+            "4": 0.2421,
+            "6": 0.0626,
             "8": 0.0117,
             "10": 0.0022
           },
           "td": {
-            "1": 0.3737,
-            "2": 0.0711
+            "1": 0.3721,
+            "2": 0.0714
           }
         },
-        "anytime_td": 0.3737,
+        "anytime_td": 0.3721,
         "mejor": {
           "stat": "rush_yds",
           "valor": 124,
@@ -1422,19 +1422,19 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.3737,
-            "p_gana": 0.5622,
-            "p_gana_si_no": 0.3747,
-            "empuje": 0.1174
+            "p_evento": 0.3721,
+            "p_gana": 0.5654,
+            "p_gana_si_no": 0.3733,
+            "empuje": 0.1206
           },
           {
             "stat": "rec_yds",
             "umbral": 50,
             "texto": "50+ yardas por recepción",
-            "p_evento": 0.1569,
-            "p_gana": 0.4742,
+            "p_evento": 0.1568,
+            "p_gana": 0.4745,
             "p_gana_si_no": 0.4393,
-            "empuje": 0.0294
+            "empuje": 0.0297
           }
         ]
       },
@@ -1472,23 +1472,23 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.3456,
-            "75": 0.174,
+            "50": 0.3457,
+            "75": 0.1741,
             "100": 0.0805,
             "125": 0.035
           },
           "rec": {
             "4": 0.4666,
-            "6": 0.1925,
+            "6": 0.1926,
             "8": 0.0627,
             "10": 0.0176
           },
           "td": {
-            "1": 0.1809,
-            "2": 0.0173
+            "1": 0.175,
+            "2": 0.0155
           }
         },
-        "anytime_td": 0.1809,
+        "anytime_td": 0.175,
         "mejor": {
           "stat": "rec_yds",
           "valor": 161,
@@ -1501,28 +1501,28 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.1809,
-            "p_gana": 0.5699,
-            "p_gana_si_no": 0.4172,
-            "empuje": 0.1251
+            "p_evento": 0.175,
+            "p_gana": 0.5829,
+            "p_gana_si_no": 0.4155,
+            "empuje": 0.1381
           },
           {
             "stat": "rec",
             "umbral": 6,
             "texto": "6+ recepciones",
-            "p_evento": 0.1925,
-            "p_gana": 0.387,
+            "p_evento": 0.1926,
+            "p_gana": 0.3868,
             "p_gana_si_no": 0.4586,
-            "empuje": -0.0578
+            "empuje": -0.058
           },
           {
             "stat": "rec_yds",
             "umbral": 75,
             "texto": "75+ yardas por recepción",
-            "p_evento": 0.174,
-            "p_gana": 0.4828,
-            "p_gana_si_no": 0.4368,
-            "empuje": 0.038
+            "p_evento": 0.1741,
+            "p_gana": 0.4825,
+            "p_gana_si_no": 0.4369,
+            "empuje": 0.0377
           },
           {
             "stat": "rec",
@@ -1537,10 +1537,10 @@
             "stat": "rec_yds",
             "umbral": 50,
             "texto": "50+ yardas por recepción",
-            "p_evento": 0.3456,
-            "p_gana": 0.4586,
-            "p_gana_si_no": 0.4375,
-            "empuje": 0.0138
+            "p_evento": 0.3457,
+            "p_gana": 0.4588,
+            "p_gana_si_no": 0.4374,
+            "empuje": 0.014
           }
         ]
       },
@@ -1578,7 +1578,7 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.2933,
+            "50": 0.2936,
             "75": 0.1333,
             "100": 0.0583,
             "125": 0.0251
@@ -1590,11 +1590,11 @@
             "10": 0.01
           },
           "td": {
-            "1": 0.2077,
-            "2": 0.0212
+            "1": 0.2031,
+            "2": 0.0218
           }
         },
-        "anytime_td": 0.2077,
+        "anytime_td": 0.2031,
         "mejor": {
           "stat": "rec_yds",
           "valor": 149,
@@ -1607,10 +1607,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.2077,
-            "p_gana": 0.5734,
-            "p_gana_si_no": 0.4111,
-            "empuje": 0.1286
+            "p_evento": 0.2031,
+            "p_gana": 0.58,
+            "p_gana_si_no": 0.4103,
+            "empuje": 0.1352
           },
           {
             "stat": "rec_yds",
@@ -1634,10 +1634,10 @@
             "stat": "rec_yds",
             "umbral": 50,
             "texto": "50+ yardas por recepción",
-            "p_evento": 0.2933,
-            "p_gana": 0.4756,
-            "p_gana_si_no": 0.432,
-            "empuje": 0.0308
+            "p_evento": 0.2936,
+            "p_gana": 0.4762,
+            "p_gana_si_no": 0.4318,
+            "empuje": 0.0314
           },
           {
             "stat": "rec",
@@ -1684,9 +1684,9 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.3615,
-            "75": 0.1833,
-            "100": 0.0908,
+            "50": 0.3617,
+            "75": 0.1834,
+            "100": 0.091,
             "125": 0.0398
           },
           "rec": {
@@ -1696,11 +1696,11 @@
             "10": 0.0107
           },
           "td": {
-            "1": 0.2606,
-            "2": 0.0339
+            "1": 0.2585,
+            "2": 0.0358
           }
         },
-        "anytime_td": 0.2606,
+        "anytime_td": 0.2585,
         "mejor": {
           "stat": "rec_yds",
           "valor": 161,
@@ -1713,10 +1713,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.2606,
-            "p_gana": 0.5698,
-            "p_gana_si_no": 0.4007,
-            "empuje": 0.125
+            "p_evento": 0.2585,
+            "p_gana": 0.5671,
+            "p_gana_si_no": 0.4022,
+            "empuje": 0.1223
           },
           {
             "stat": "rec",
@@ -1740,19 +1740,19 @@
             "stat": "rec_yds",
             "umbral": 75,
             "texto": "75+ yardas por recepción",
-            "p_evento": 0.1833,
-            "p_gana": 0.4697,
-            "p_gana_si_no": 0.4392,
-            "empuje": 0.0249
+            "p_evento": 0.1834,
+            "p_gana": 0.47,
+            "p_gana_si_no": 0.4391,
+            "empuje": 0.0252
           },
           {
             "stat": "rec_yds",
             "umbral": 50,
             "texto": "50+ yardas por recepción",
-            "p_evento": 0.3615,
-            "p_gana": 0.4526,
-            "p_gana_si_no": 0.4404,
-            "empuje": 0.0078
+            "p_evento": 0.3617,
+            "p_gana": 0.4523,
+            "p_gana_si_no": 0.4405,
+            "empuje": 0.0075
           }
         ]
       },
@@ -1791,8 +1791,8 @@
           },
           "rec_yds": {
             "50": 0.1861,
-            "75": 0.072,
-            "100": 0.0223,
+            "75": 0.0721,
+            "100": 0.0224,
             "125": 0.0085
           },
           "rec": {
@@ -1802,11 +1802,11 @@
             "10": 0.0016
           },
           "td": {
-            "1": 0.1364,
-            "2": 0.0079
+            "1": 0.1378,
+            "2": 0.0064
           }
         },
-        "anytime_td": 0.1364,
+        "anytime_td": 0.1378,
         "mejor": {
           "stat": "rec_yds",
           "valor": 121,
@@ -1819,10 +1819,10 @@
             "stat": "td",
             "umbral": 1,
             "texto": "1+ touchdowns",
-            "p_evento": 0.1364,
-            "p_gana": 0.5843,
-            "p_gana_si_no": 0.4228,
-            "empuje": 0.1395
+            "p_evento": 0.1378,
+            "p_gana": 0.5835,
+            "p_gana_si_no": 0.4226,
+            "empuje": 0.1387
           },
           {
             "stat": "rec",
