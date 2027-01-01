@@ -555,10 +555,10 @@
         },
         "sobre": {
           "pass_yds": {
-            "200": 0.7182,
+            "200": 0.718,
             "250": 0.5012,
-            "300": 0.302,
-            "350": 0.1629
+            "300": 0.3019,
+            "350": 0.1628
           },
           "pass_td": {
             "1": 0.8594,
@@ -620,19 +620,19 @@
             "stat": "pass_yds",
             "umbral": 350,
             "texto": "350+ yardas por pase",
-            "p_evento": 0.1629,
-            "p_gana": 0.6587,
-            "p_gana_si_no": 0.5693,
-            "empuje": 0.0748
+            "p_evento": 0.1628,
+            "p_gana": 0.6585,
+            "p_gana_si_no": 0.5694,
+            "empuje": 0.0746
           },
           {
             "stat": "pass_yds",
             "umbral": 300,
             "texto": "300+ yardas por pase",
-            "p_evento": 0.302,
-            "p_gana": 0.6377,
-            "p_gana_si_no": 0.5606,
-            "empuje": 0.0538
+            "p_evento": 0.3019,
+            "p_gana": 0.6376,
+            "p_gana_si_no": 0.5607,
+            "empuje": 0.0537
           },
           {
             "stat": "pass_yds",
@@ -650,7 +650,7 @@
         "espn_id": 4047365,
         "jugador": "Josh Jacobs",
         "posicion": "RB",
-        "en_duda": false,
+        "en_duda": true,
         "media": {
           "pass_yds": 0.0,
           "pass_td": 0.0,
@@ -774,7 +774,7 @@
           },
           "rec": {
             "4": 0.6009,
-            "6": 0.3041,
+            "6": 0.304,
             "8": 0.1183,
             "10": 0.0381
           },
@@ -805,10 +805,10 @@
             "stat": "rec",
             "umbral": 6,
             "texto": "6+ recepciones",
-            "p_evento": 0.3041,
-            "p_gana": 0.5406,
-            "p_gana_si_no": 0.6028,
-            "empuje": -0.0433
+            "p_evento": 0.304,
+            "p_gana": 0.5408,
+            "p_gana_si_no": 0.6027,
+            "empuje": -0.0431
           },
           {
             "stat": "rec_yds",
@@ -942,8 +942,8 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.5207,
-            "75": 0.3336,
+            "50": 0.5206,
+            "75": 0.3335,
             "100": 0.1949,
             "125": 0.1124
           },
@@ -1007,19 +1007,19 @@
             "stat": "rec_yds",
             "umbral": 75,
             "texto": "75+ yardas por recepción",
-            "p_evento": 0.3336,
-            "p_gana": 0.6079,
+            "p_evento": 0.3335,
+            "p_gana": 0.6078,
             "p_gana_si_no": 0.5719,
-            "empuje": 0.024
+            "empuje": 0.0239
           },
           {
             "stat": "rec_yds",
             "umbral": 50,
             "texto": "50+ yardas por recepción",
-            "p_evento": 0.5207,
-            "p_gana": 0.5913,
-            "p_gana_si_no": 0.5758,
-            "empuje": 0.0074
+            "p_evento": 0.5206,
+            "p_gana": 0.5912,
+            "p_gana_si_no": 0.5759,
+            "empuje": 0.0073
           }
         ]
       },
@@ -1217,8 +1217,8 @@
         },
         "sobre": {
           "pass_yds": {
-            "200": 0.6757,
-            "250": 0.431,
+            "200": 0.6756,
+            "250": 0.4309,
             "300": 0.236,
             "350": 0.113
           },
@@ -1291,10 +1291,10 @@
             "stat": "pass_yds",
             "umbral": 250,
             "texto": "250+ yardas por pase",
-            "p_evento": 0.431,
-            "p_gana": 0.458,
-            "p_gana_si_no": 0.3789,
-            "empuje": 0.045
+            "p_evento": 0.4309,
+            "p_gana": 0.4579,
+            "p_gana_si_no": 0.379,
+            "empuje": 0.0449
           }
         ]
       },
@@ -1303,7 +1303,7 @@
         "espn_id": 4429059,
         "jugador": "Woody Marks",
         "posicion": "RB",
-        "en_duda": false,
+        "en_duda": true,
         "media": {
           "pass_yds": 0.0,
           "pass_td": 0.0,
@@ -1596,15 +1596,15 @@
             "125": 0.0
           },
           "rec_yds": {
-            "50": 0.2422,
+            "50": 0.2421,
             "75": 0.0967,
             "100": 0.0378,
             "125": 0.0119
           },
           "rec": {
-            "4": 0.3616,
+            "4": 0.3615,
             "6": 0.1186,
-            "8": 0.0283,
+            "8": 0.0282,
             "10": 0.0049
           },
           "td": {
@@ -1634,19 +1634,19 @@
             "stat": "rec_yds",
             "umbral": 50,
             "texto": "50+ yardas por recepción",
-            "p_evento": 0.2422,
-            "p_gana": 0.4496,
-            "p_gana_si_no": 0.4013,
-            "empuje": 0.0366
+            "p_evento": 0.2421,
+            "p_gana": 0.4494,
+            "p_gana_si_no": 0.4014,
+            "empuje": 0.0364
           },
           {
             "stat": "rec",
             "umbral": 4,
             "texto": "4+ recepciones",
-            "p_evento": 0.3616,
-            "p_gana": 0.3808,
-            "p_gana_si_no": 0.4312,
-            "empuje": -0.0322
+            "p_evento": 0.3615,
+            "p_gana": 0.3806,
+            "p_gana_si_no": 0.4313,
+            "empuje": -0.0324
           }
         ]
       },
@@ -1685,12 +1685,12 @@
           },
           "rec_yds": {
             "50": 0.2882,
-            "75": 0.1282,
+            "75": 0.1281,
             "100": 0.0537,
             "125": 0.0215
           },
           "rec": {
-            "4": 0.2305,
+            "4": 0.2304,
             "6": 0.0684,
             "8": 0.0159,
             "10": 0.0032
@@ -1722,19 +1722,19 @@
             "stat": "rec_yds",
             "umbral": 75,
             "texto": "75+ yardas por recepción",
-            "p_evento": 0.1282,
-            "p_gana": 0.4696,
+            "p_evento": 0.1281,
+            "p_gana": 0.4692,
             "p_gana_si_no": 0.4047,
-            "empuje": 0.0566
+            "empuje": 0.0562
           },
           {
             "stat": "rec",
             "umbral": 4,
             "texto": "4+ recepciones",
-            "p_evento": 0.2305,
-            "p_gana": 0.364,
-            "p_gana_si_no": 0.4277,
-            "empuje": -0.049
+            "p_evento": 0.2304,
+            "p_gana": 0.3637,
+            "p_gana_si_no": 0.4278,
+            "empuje": -0.0493
           },
           {
             "stat": "rec_yds",
